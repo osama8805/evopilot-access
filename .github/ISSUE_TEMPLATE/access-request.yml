@@ -1,0 +1,30 @@
+name: Access request
+description: Ask for a place in the closed preview.
+title: "[access] "
+labels: ["access"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Three questions, and nothing else is collected. A person reads this and replies here.
+  - type: textarea
+    id: target
+    attributes:
+      label: What would you point the reviewer at?
+      description: A repository, a branch, a kind of change. No secrets, no customer names.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Which platform is the code on?
+      placeholder: GitHub, GitLab, something else
+    validations:
+      required: true
+  - type: textarea
+    id: trust
+    attributes:
+      label: What would you need to see before you trusted a review?
+      description: The thing that would make the difference between reading a page and running one.
+    validations:
+      required: true
