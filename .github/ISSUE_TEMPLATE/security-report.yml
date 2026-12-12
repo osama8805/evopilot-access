@@ -1,0 +1,39 @@
+name: Security report
+description: Report a vulnerability in EvoPilot or in this site.
+title: "[security] "
+labels: ["security"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A person reads these answers and replies in this issue.
+
+        This is for a problem in EvoPilot or on evopilot-site.pages.dev. Do not test against anyone else's live service, and do not post an exploit that would work against a deployment you do not own: describe it well enough to reproduce instead.
+  - type: textarea
+    id: affected
+    attributes:
+      label: What was affected?
+      description: The service, this site, the GitHub App, the receipt format, or the sandbox. A version or a link helps.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can it be reproduced?
+      description: Steps, or a receipt and the command that checks it. Against an instance you control is better than against the live one.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: What does an attacker gain?
+      description: One paragraph is enough. What they can read, change, or make the product say that is not true.
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: How should we reach you?
+      description: Your GitHub handle is enough. Say here whether you want to be named when it is fixed, or to stay unnamed.
+    validations:
+      required: true
