@@ -1,30 +1,48 @@
 name: Access request
-description: Ask for a place in the closed preview.
+description: Ask for access to EvoPilot.
 title: "[access] "
-labels: ["access"]
+labels: ["access-request"]
 body:
   - type: markdown
     attributes:
       value: |
-        Three questions, and nothing else is collected. A person reads this and replies here.
-  - type: textarea
+        A person reads these answers and replies in this issue.
+  - type: input
     id: target
     attributes:
-      label: What would you point the reviewer at?
-      description: A repository, a branch, a kind of change. No secrets, no customer names.
+      label: Which repository or codebase would you point it at?
+      description: A link or a name. Private is fine.
+    validations:
+      required: true
+  - type: dropdown
+    id: visibility
+    attributes:
+      label: Is it public or private?
+      description: Pick one.
+      options:
+        - Public
+        - Private
+        - Not on GitHub
     validations:
       required: true
   - type: input
-    id: platform
+    id: size
     attributes:
-      label: Which platform is the code on?
-      placeholder: GitHub, GitLab, something else
+      label: What language is it, and roughly how big?
+      description: For example "Python, about 20k lines" or "TypeScript, a small service".
     validations:
       required: true
   - type: textarea
-    id: trust
+    id: goal
     attributes:
-      label: What would you need to see before you trusted a review?
-      description: The thing that would make the difference between reading a page and running one.
+      label: What do you want out of a review?
+      description: The kind of problem you want it to catch, or the change you want looked at.
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: How should we reach you?
+      description: Your GitHub handle is enough; add an email only if you want a reply there.
     validations:
       required: true
