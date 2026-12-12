@@ -4,7 +4,7 @@ This repository is the way to ask for a place in EvoPilot. It holds no code, and
 
 ## What EvoPilot is
 
-EvoPilot reviews code changes. Point it at a GitHub pull request and it posts findings as review comments. Every finding quotes the exact line of code it is about, so you can check it in the diff instead of trusting the tool. It posts a limited number of findings per change, not everything it could say. A run also writes a receipt: a file recording what was reviewed and what was checked, which you can verify offline without an account.
+EvoPilot reviews code changes. Point it at a GitHub pull request and it posts one comment on the pull request, listing a limited number of findings, not everything it could say. Every finding quotes the exact line of code it is about, so you can check it in the diff instead of trusting the tool. A run also writes a receipt: a file recording what was reviewed and what was checked, which you can verify offline without an account.
 
 ## What it costs
 
